@@ -29,6 +29,10 @@ npm run dev -- --host 127.0.0.1 --port 5180
 
 Open the local URL printed by Vite. Sign up with an email and password, confirm the email if that option is enabled in Supabase, then log in. The Planner generates the schedule; **Save plan** stores it in Supabase. Dashboard supports viewing and deleting saved plans. Logout ends the Supabase session.
 
+## Deploy to Vercel
+
+Keep the Vercel project root set to the repository root. `vercel.json` installs the frontend dependencies and runs its production build. Configure `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY`, and `VITE_API_URL` in the Vercel project settings; `VITE_API_URL` must point to a deployed backend, not `localhost`.
+
 ## Project structure
 
 - `frontend/` React, TypeScript, Vite, responsive landing page and authenticated workspace.
