@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.vercel/
+.DS_Store
